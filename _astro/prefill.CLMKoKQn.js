@@ -1,0 +1,1 @@
+var e=`ems:prefill`,t=null;function n(n){t={...t,...n},document.dispatchEvent(new CustomEvent(e,{detail:t}))}function r(){return t}function i(t){document.addEventListener(e,e=>t(e.detail))}export{i as n,n as r,r as t};

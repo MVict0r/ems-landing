@@ -1,0 +1,1 @@
+import{n as e,t}from"./analytics.DYJ3VAPp.js";t(),e();var n=document.querySelectorAll(`[data-reveal]`);if(!(`IntersectionObserver`in window))n.forEach(e=>e.classList.add(`is-visible`));else{let e=new IntersectionObserver(t=>{for(let n of t)n.isIntersecting&&(n.target.classList.add(`is-visible`),e.unobserve(n.target))},{rootMargin:`0px 0px -10% 0px`});n.forEach(t=>e.observe(t))}

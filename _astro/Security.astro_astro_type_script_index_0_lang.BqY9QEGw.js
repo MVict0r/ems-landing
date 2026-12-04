@@ -1,0 +1,1 @@
+import{r as e}from"./prefill.CLMKoKQn.js";document.querySelector(`.sec-link`)?.addEventListener(`click`,t=>{let n=t.currentTarget;e({source_block:`security`,role:n.dataset.role})});

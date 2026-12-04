@@ -1,0 +1,1 @@
+import{i as e}from"./analytics.DYJ3VAPp.js";document.querySelectorAll(`.faq-list details`).forEach(t=>{let n=!1;t.querySelector(`summary`).addEventListener(`click`,()=>n=!0),t.addEventListener(`toggle`,()=>{t.open&&n&&e(`faq_open`,{question:Number(t.dataset.faq),source_block:`faq`}),n=!1})});
